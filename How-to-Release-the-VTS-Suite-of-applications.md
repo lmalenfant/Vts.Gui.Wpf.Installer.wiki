@@ -1,6 +1,6 @@
 ## Release the VTS NuGet package, the MATLAB Interoperability, the MCCL Command-line and the WPF GUI
 
-### VTS Repo changes
+### VTS Repository changes
 * Create a new branch for the release.
 * Update NuGet packages in the solution.
 * Update the version numbers in the Vts (Properties -> Package).
@@ -21,7 +21,7 @@
 * Publish the release.
 
 ### To update the MonteCarlo repository:
-* Clone the MonteCarlo repository alongside the VTS repo.
+* Clone the MonteCarlo repository alongside the VTS repository.
 * Copy the .git folder from the Vts.MonteCarlo folder into the VTS\src folder.
 * In SourceTree open the git repository in VTS\src.
 * In Source tree, discard the removal of the .gitignore file, this will eliminate the excluded files from the list.
@@ -29,7 +29,7 @@
 * In Source tree, if there are any files that are untracked that are not needed in the repo, add them to the .gitignore file.
 * The list should now include the .gitignore file (if there were changes) and any source files that changed in the main VTS repo for Vts.MonteCarlo.
 
-### MCCL Repo changes
+### MCCL Repository changes
 * Open the Vts.MonteCarlo.sln from the Vts\src folder.
 * Create a new branch for the release.
 * Update NuGet packages including the new VTS package.
@@ -46,8 +46,8 @@
   * MC_vX.X.X_Mac_x64.zip
   * MC_vX.X.X_Win_x64.zip
 
-### WPF Repo changes
-* The Installer application and the Vts.Vpf.Gui repo need to be cloned to the same folder.
+### WPF Repository changes
+* Clone the Installer repository alongside the Vts.Wpf.Gui repository.
 * Open the Vts.Wpf.Gui project.
 * Create a new branch for the release.
 * Update NuGet packages including the new VTS package.
