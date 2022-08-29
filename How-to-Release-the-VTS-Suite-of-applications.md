@@ -11,6 +11,7 @@
 * Run BuildTestRelease.ps1 on a Windows machine (this is required for the MATLAB interoperability)
 * Verify the NuGet file created by the build. 
 * Publish the new VTS package to NuGet.
+* Commit the changes to the branch.
 * Create a Pull Request and merge the release branch into master.
 
 ## MATLAB Release
@@ -34,6 +35,7 @@
 * Update NuGet packages including the new VTS package
 * Update the version numbers in Vts.MonteCarlo.Application (Properties -> Package)
 * Update the version numbers in Vts.MonteCarlo.PostProcessor.Application (Properties -> Package)
+* Commit the changes to the branch.
 * Create a Pull Request and merge the release branch into master.
 
 ## MCCL Release
@@ -45,7 +47,19 @@
   * MC_vX.X.X_Win_x64.zip
 
 ## WPF Repo changes
-* Open the Vts.Wpf.Gui project
-* Create a new branch for the release
-* Update the version number for the release
-* 
+* The Installer application and the Vts.Vpf.Gui repo need to be cloned to the same folder.
+* Open the Vts.Wpf.Gui project.
+* Create a new branch for the release.
+* Update NuGet packages including the new VTS package.
+* Update the version number for the release.
+* Rebuild the WhiteList version of the WPF GUI.
+* Commit the changes to the branch.
+* Create a Pull Request and merge the release branch into master.
+
+## WPF Release
+* Update the version number in the Installer project.
+* Build the release
+* Create a release from the source code commit with the updates.
+* Add the release notes to the release.
+* Browse to the Release folder in the Installer project
+* Upload the Vts.Gui.Wpf.Installer.msi file to the release.
