@@ -15,7 +15,7 @@
 * Create a Pull Request and merge the release branch into master.
 
 ### MATLAB Release
-* Create a release from the source code commit with the updates.
+* Create a release from the commit with the updates, it should be the commit with the tag.
 * Add the release notes to the release.
 * Browse to the releases folder and upload the VTS_MATLAB_vX.X.XBeta.zip (X.X.X is the current version number).
 * Publish the release.
@@ -39,7 +39,7 @@
 * Create a Pull Request and merge the release branch into master.
 
 ### MCCL Release
-* Create a release from the source code commit with the updates.
+* Create a release from the commit with the updates, it should be the commit with the tag.
 * Add the release notes to the release.
 * Browse to the releases folder and upload the 3 zip files (X.X.X is the current version number):
   * MC_vX.X.X_Linux_x64.zip
@@ -59,7 +59,7 @@
 ### WPF Release
 * Update the version number in the Installer project.
 * Build the release.
-* Create a release from the source code commit with the updates.
+* Create a release from the commit with the updates, it should be the commit with the tag.
 * Add the release notes to the release.
 * Browse to the Release folder in the Installer project.
 * Upload the Vts.Gui.Wpf.Installer.msi file to the release.
