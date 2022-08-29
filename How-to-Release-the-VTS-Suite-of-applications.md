@@ -1,6 +1,7 @@
 # Release the VTS NuGet package, the MATLAB Interoperability, the MCCL Command-line and the WPF GUI
 
 ## VTS Repo changes
+* Create a new branch for the release
 * Update NuGet packages in the solution
 * Update the Version numbers in the Vts (Properties -> Package)
 * Update the Version in BuildTestRelease.ps1
@@ -10,11 +11,13 @@
 * Run BuildTestRelease.ps1 on a Windows machine (this is required for the MATLAB interoperability)
 * Verify the NuGet file created by the build. 
 * Publish the new VTS package to NuGet.
+* Create a Pull Request and merge the release branch into master.
 
 ## MATLAB Release
 * Create a release from the source code commit with the updates
 * Add the release notes to the release
 * Browse to the releases folder and upload the VTS_MATLAB_vX.X.XBeta.zip (X.X.X is the current version number)
+* Publish the release.
 
 ## To update the MonteCarlo repository:
 * Clone the MonteCarlo repository alongside the VTS repo.
@@ -31,13 +34,18 @@
 * Update NuGet packages including the new VTS package
 * Update the version numbers in Vts.MonteCarlo.Application (Properties -> Package)
 * Update the version numbers in Vts.MonteCarlo.PostProcessor.Application (Properties -> Package)
+* Create a Pull Request and merge the release branch into master.
 
 ## MCCL Release
-* Create a release from the source code commit with the updates
-* Add the release notes to the release
-* Browse to the releases folder and upload the 3 zip files (X.X.X is the current version number)
+* Create a release from the source code commit with the updates.
+* Add the release notes to the release.
+* Browse to the releases folder and upload the 3 zip files (X.X.X is the current version number):
   * MC_vX.X.X_Linux_x64.zip
   * MC_vX.X.X_Mac_x64.zip
   * MC_vX.X.X_Win_x64.zip
 
-## WPF Repo
+## WPF Repo changes
+* Open the Vts.Wpf.Gui project
+* Create a new branch for the release
+* Update the version number for the release
+* 
