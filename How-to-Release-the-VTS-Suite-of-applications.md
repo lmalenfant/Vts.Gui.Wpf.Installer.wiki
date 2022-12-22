@@ -14,6 +14,7 @@
 * Commit the changes to the branch.
 * Create a Pull Request and merge the release branch into master.
 * Add a tag for the release Version_x.x
+* Add a tag for the Monte Carlo release MC_x.x
 
 ### MATLAB Release
 * Create a release from the commit with the updates, it should be the commit with the tag.
